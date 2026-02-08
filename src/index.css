@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Leaflet popup customization */
+.leaflet-popup-content-wrapper {
+  background-color: #34495e !important;
+  color: #ecf0f1 !important;
+  border: 2px solid #e67e22 !important;
+  border-radius: 8px !important;
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+.leaflet-popup-tip {
+  background-color: #34495e !important;
+  border-left: 2px solid #e67e22 !important;
+  border-bottom: 2px solid #e67e22 !important;
+}
+
+.leaflet-popup-content strong {
+  color: #e67e22 !important;
+}
+
+.leaflet-container {
+  font-family: 'Courier New', Courier, monospace;
+}
