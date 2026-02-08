@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/poc-gps-tracker-sound/static/css/main.7c921665.css",
+    "main.js": "/poc-gps-tracker-sound/static/js/main.99fd74cb.js",
+    "static/js/453.907896e5.chunk.js": "/poc-gps-tracker-sound/static/js/453.907896e5.chunk.js",
+    "index.html": "/poc-gps-tracker-sound/index.html",
+    "main.7c921665.css.map": "/poc-gps-tracker-sound/static/css/main.7c921665.css.map",
+    "main.99fd74cb.js.map": "/poc-gps-tracker-sound/static/js/main.99fd74cb.js.map",
+    "453.907896e5.chunk.js.map": "/poc-gps-tracker-sound/static/js/453.907896e5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7c921665.css",
+    "static/js/main.99fd74cb.js"
+  ]
+}
